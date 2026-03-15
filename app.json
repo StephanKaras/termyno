@@ -1,0 +1,71 @@
+{
+  "expo": {
+    "name": "Termyno",
+    "slug": "termyno",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "termyno",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8FAFC"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "de.termyno.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Termyno uses your location to show nearby businesses and services.",
+        "NSCameraUsageDescription": "Termyno needs camera access to update your profile photo.",
+        "NSPhotoLibraryUsageDescription": "Termyno needs photo library access to update your profile photo."
+      }
+    },
+    "android": {
+      "package": "de.termyno.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#4F46E5",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-localization",
+      "expo-font",
+      "expo-image",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Termyno uses your location to show nearby businesses and services."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F8FAFC"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "termyno"
+      },
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
